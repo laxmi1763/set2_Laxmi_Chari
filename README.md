@@ -61,5 +61,7 @@ These small exercises are great for:<br>
 Strengthening logic-building and debugging skills.<br>
 Practicing structured Python code with functions and validation.<br>
 Getting comfortable with test-driven programming using unittest.<br>
-<br>
-👩‍💻 Author Developed by Laxmi Chari MCA student passionate about web development, design, and building creative applications.<br>
+<br><br>
+👩‍💻 Author <br>
+Developed by Laxmi Chari <br>
+MCA student passionate about web development, design, and building creative applications.<br>
